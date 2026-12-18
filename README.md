@@ -14,7 +14,7 @@ Ingyenes, hirdetésmentes Android-alkalmazás a vérnyomás, a pulzus és a megj
 
 1. Nyisd meg a fenti APK-linket a telefonod böngészőjében, és töltsd le a fájlt.
 2. Érintsd meg a letöltött fájlt. Ha a telefon kéri, engedélyezd a telepítést a böngészőnek vagy a fájlkezelőnek („ismeretlen források”).
-3. Új verziónál ugyanígy telepítsd felül, az adataid megmaradnak.
+3. Új verziónál a Névjegy fülön a **Frissítés keresése** gombbal (4.1-es verziótól), vagy a fenti linkről kézzel is felülírhatod, az adataid megmaradnak.
 
 ## Mit tud?
 
@@ -25,4 +25,4 @@ Ingyenes, hirdetésmentes Android-alkalmazás a vérnyomás, a pulzus és a megj
 - Háziorvos és sürgősségi elérhetőségek a Névjegy fülön (szerkeszthető)
 - Automatikus mentés, az adatok csak a telefonodon maradnak
 
-Az alkalmazásnak nincs internet-hozzáférése, az adataidat sehova nem küldi el.
+Az adataid csak a telefonodon maradnak, az alkalmazás sehova nem küldi el őket. Internetet kizárólag a frissítés kereséséhez és letöltéséhez használ (Névjegy fül → Frissítés).
