@@ -4,6 +4,8 @@ Ingyenes, hirdetésmentes Android-alkalmazás a vérnyomás, a pulzus és a megj
 
 > Nem orvosi eszköz. Az értékek értelmezéséhez és a kezeléshez mindig kérd ki az orvosod véleményét.
 
+> **Figyelem!** Az alkalmazás hivatalosan kizárólag ezen az oldalon (github.com/vernyomasmero86/vernyomas-naplo) tölthető le. Az ettől eltérő forrásból származó telepítőfájl módosított vagy kártékony lehet, ezért annak telepítése nem javasolt.
+
 ## Letöltés
 
 - **Alkalmazás (APK):** [vernyomas-naplo.apk](https://github.com/vernyomasmero86/vernyomas-naplo/releases/latest/download/vernyomas-naplo.apk)
